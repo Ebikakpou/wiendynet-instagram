@@ -101,3 +101,4 @@ pip install -r requirements.txt
 python scripts/render.py --only d01-m     # redraw one post
 python scripts/post.py --dry-run --date 2026-12-14 --slot morning
 ```
+# wiendynet-instagram
