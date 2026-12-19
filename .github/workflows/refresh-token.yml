@@ -1,0 +1,42 @@
+name: Refresh Instagram token
+
+# Instagram long-lived tokens last 60 days. This renews it every week and saves
+# the new one back into the IG_ACCESS_TOKEN secret, so it never expires.
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # Mondays, 4am Lagos
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refresh and store token
+        env:
+          OLD: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          case "$OLD" in
+            IG*) ;;
+            *) echo "Token is a Unified-login (EAA) system-user token. It does not need this refresh; nothing to do."; exit 0;;
+          esac
+          if [ -z "$GH_TOKEN" ]; then echo "::error::GH_PAT secret is missing (see README step 5)"; exit 1; fi
+          RESP=$(curl -sS --get "https://graph.instagram.com/refresh_access_token" \
+            --data-urlencode "grant_type=ig_refresh_token" \
+            --data-urlencode "access_token=$OLD")
+          NEW=$(echo "$RESP" | jq -r '.access_token // empty')
+          if [ -z "$NEW" ]; then
+            echo "::error::Refresh failed: $(echo "$RESP" | jq -c '.error // .')"
+            exit 1
+          fi
+          echo "::add-mask::$NEW"
+          gh secret set IG_ACCESS_TOKEN --repo "$REPO" --body "$NEW"
+          DAYS=$(( $(echo "$RESP" | jq -r '.expires_in') / 86400 ))
+          echo "Token refreshed. Valid for another $DAYS days."

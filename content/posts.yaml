@@ -1,0 +1,1517 @@
+# WiendyNET content queue — 3 posts a day.
+# Slots: morning = LEARN (tips, carousels) · midday = ENGAGE (quizzes, polls in comments)
+#        evening = INSPIRE / CONVERT (courses, cohorts, how we teach)
+# Slide templates: cover, statement, point, list, code, quiz, answer, versus, cta
+# Wrap words in [[double brackets]] to highlight them in sky blue.
+# `expires`: after this date the post is skipped (used for cohort-date posts).
+
+posts:
+
+# ============================================================ DAY 1
+- id: d01-m
+  day: 1
+  slot: morning
+  slides:
+    - t: cover
+      art: ada
+      chips: ["Data", "Cloud", "Web", "Cyber"]
+      tag: Career guide
+      title: "5 tech skills [[paying well]] in 2027"
+      sub: "Not sure where to start? Swipe and find the one that fits how your brain works."
+    - t: point
+      n: "01"
+      title: Data Analytics
+      body: "You love patterns and spreadsheets. You turn messy numbers into [[decisions]] a business can act on."
+      chips: [Excel, SQL, Power BI, Python]
+    - t: point
+      n: "02"
+      title: Cloud & DevOps
+      body: "You like making things run smoothly. You keep apps [[online, fast and secure]] for millions of users."
+      chips: [Linux, Docker, AWS, CI/CD]
+    - t: point
+      n: "03"
+      title: Web Development
+      body: "You want to build what people click. Websites, dashboards, [[full products]]."
+      chips: [HTML, CSS, JavaScript, React, Node.js]
+    - t: point
+      n: "04"
+      title: Cyber Security
+      body: "You think like a detective. You protect systems, data and people from [[attacks]]."
+      chips: [Networking, Linux, Ethical hacking]
+    - t: point
+      n: "05"
+      title: Mobile App Development
+      body: "You want your idea in everyone's pocket. One codebase, [[Android and iOS]]."
+      chips: [JavaScript, React Native]
+    - t: statement
+      title: "Which one is [[yours]]?"
+      sub: "Comment 1, 2, 3, 4 or 5 and we'll tell you where to start."
+  caption: |
+    Thinking of entering tech in 2027 but confused about which path to take? 🤔
+
+    Here are 5 skills companies are hiring for right now, and the kind of person each one suits.
+
+    👉 Comment the number that sounds like YOU and we'll reply with where to start.
+
+    💾 Save this post so you can come back to it.
+
+    #WiendyNET #LearnToCode #TechInNigeria #TechCareers #AbujaTech
+  replies:
+    "1": "Great pick {user}! 📊 Start with Excel, then SQL, then Power BI. Our Data Analytics track covers all three plus Python. {next_cohort}. Details: {website}"
+    "2": "Love it {user}! ☁️ Start with Linux basics and Git, then Docker and AWS. Our Cloud & DevOps track walks you through all of it. {next_cohort}. Details: {website}"
+    "3": "Nice one {user}! 🌐 Start with HTML and CSS, then JavaScript, then React. Our Web Development track takes you all the way to full stack. {next_cohort}. Details: {website}"
+    "4": "Detective mode on {user}! 🔐 Start with networking and Linux fundamentals. Our Cyber Security track builds from there. {next_cohort}. Details: {website}"
+    "5": "Great choice {user}! 📱 Start with JavaScript, then React, then React Native. Our Mobile App track covers the full path. {next_cohort}. Details: {website}"
+
+- id: d01-n
+  day: 1
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Quick poll
+      q: "If you could build [[one thing]] this year, what would it be?"
+      options: ["A website for a business", "A data dashboard", "A mobile app", "My own cloud server"]
+      hint: "Comment A, B, C or D"
+  caption: |
+    Be honest 👀 If you had the skills today, what would you build FIRST?
+
+    A 🌐 A website for a business
+    B 📊 A data dashboard
+    C 📱 A mobile app
+    D ☁️ Your own cloud server
+
+    Drop your letter in the comments 👇 We're curious what Abuja (and the rest of Nigeria) wants to build.
+
+    #WiendyNET #LearnToCode #TechInNigeria #BuildInPublic #NaijaTech
+
+- id: d01-e
+  day: 1
+  slot: evening
+  expires: 2027-02-22
+  slides:
+    - t: cover
+      photo: p1
+      layout: split
+      focus: [0.5, 0.3]
+      tag: Hello, Instagram
+      title: "We teach tech [[the practical way]]"
+      sub: "Live online classes. Real projects. Internship support. Welcome to WiendyNET."
+    - t: list
+      tag: What you get
+      title: "Every WiendyNET programme comes with"
+      items:
+        - "Live virtual classes with a [[real instructor]]"
+        - "Every class [[recorded]] in your student classroom"
+        - "Hands-on practicals every week"
+        - "A [[capstone project]] for your portfolio"
+        - "Internship support after training"
+    - t: cta
+  caption: |
+    Hello Instagram 👋 We're WiendyNET, a tech training school helping Nigerians build real, job-ready tech skills.
+
+    ✅ Live online classes (join from anywhere)
+    ✅ Every class recorded, so you never fall behind
+    ✅ Weekly practicals and a capstone project
+    ✅ Internship support after training
+
+    Courses: Data Analytics, Data Science, Cloud/DevOps, Web Development, Python with Django, Cyber Security, Mobile Apps and more.
+
+    📅 Cohort 1 starts 25 January 2027
+    💳 ₦225,000, payable in up to 3 instalments
+
+    Follow us for daily tech tips, and tag a friend who's been saying "I want to learn tech" 👇
+
+    📧 info@wiendynet.com.ng · 📞 0803 992 1270
+
+    #WiendyNET #LearnToCode #TechInNigeria #AbujaTech #TechTraining
+
+# ============================================================ DAY 2
+- id: d02-m
+  day: 2
+  slot: morning
+  slides:
+    - t: cover
+      art: tunde
+      chips: ["pwd", "ls -la", "cd", "grep"]
+      tag: DevOps tip
+      title: "5 Linux commands [[every beginner]] needs"
+      sub: "Cloud, DevOps, cyber security: they all run on Linux. Start here."
+    - t: code
+      tag: "1 · Where am I?"
+      title: "pwd: print working directory"
+      code: |
+        $ pwd
+        /home/ebika/projects
+      note: "Shows the folder you're currently in. Your first command when you feel lost."
+    - t: code
+      tag: "2 · What's here?"
+      title: "ls -la: list everything"
+      code: |
+        $ ls -la
+        drwxr-xr-x  app/
+        -rw-r--r--  .env
+        -rw-r--r--  README.md
+      note: "-l shows details, -a shows hidden files (the ones starting with a dot)."
+    - t: code
+      tag: "3 · Move around"
+      title: "cd: change directory"
+      code: |
+        $ cd projects/app
+        $ cd ..        # go up one level
+        $ cd ~         # go home
+    - t: code
+      tag: "4 · Create folders"
+      title: "mkdir -p: make nested folders"
+      code: |
+        $ mkdir -p site/css/images
+      note: "-p creates every missing folder in the path in one go."
+    - t: code
+      tag: "5 · Find anything"
+      title: "grep -r: search inside files"
+      code: |
+        $ grep -r "password" ./config
+      note: "Searches every file in a folder for a word. DevOps engineers use this daily."
+    - t: statement
+      title: "[[Save]] this for your first Linux day"
+      sub: "Which command did you already know? Tell us in the comments."
+  caption: |
+    Every cloud server you'll ever touch runs Linux 🐧
+
+    Master these 5 commands and the terminal stops being scary:
+    1️⃣ pwd
+    2️⃣ ls -la
+    3️⃣ cd
+    4️⃣ mkdir -p
+    5️⃣ grep -r
+
+    💾 Save this and practise tonight. Which one did you already know? 👇
+
+    #WiendyNET #Linux #DevOps #CloudComputing #LearnToCode
+
+- id: d02-n
+  day: 2
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Guess the output
+      q: "What will this Python code print?"
+      code: |
+        print("5" + "5")
+      options: ["10", "55", "Error", "5 + 5"]
+    - t: answer
+      answer: "B: 55"
+      body: "The quotes make \"5\" a [[string]] (text), not a number. Adding two strings joins them together. To get 10, use numbers: print(5 + 5)."
+  caption: |
+    Python beginners get this one wrong ALL the time 😅
+
+    What does print("5" + "5") give you?
+    A) 10
+    B) 55
+    C) Error
+    D) 5 + 5
+
+    Comment your answer BEFORE you swipe 👀 No cheating!
+
+    #WiendyNET #Python #CodingChallenge #LearnPython #TechInNigeria
+
+- id: d02-e
+  day: 2
+  slot: evening
+  slides:
+    - t: cover
+      photo: p3
+      layout: circle
+      focus: [0.5, 0.3]
+      tag: How we teach
+      title: "Busy? Pick the cohort that [[fits your life]]"
+      sub: "Work, school or business: you can still learn tech properly."
+    - t: versus
+      tag: Two schedules
+      q: "Choose your rhythm"
+      a: {title: "Weekday cohort", body: "Monday, Wednesday and Friday. 2 hours per class. Great if your evenings are free."}
+      b: {title: "Weekend cohort", body: "6 hours every weekend. Great if your weekdays are packed."}
+      hint: "Which suits you? Comment A or B"
+    - t: list
+      tag: Either way
+      title: "Both cohorts get"
+      items:
+        - "Live classes, all [[recorded]]"
+        - "Replays in your student classroom"
+        - "Weekly practicals"
+        - "3 months to job-ready skills"
+  caption: |
+    "I don't have time to learn tech" 🙅🏾‍♂️ We hear you, so we built two schedules.
+
+    🗓 Weekday cohort: Mon, Wed & Fri, 2 hours per class
+    🗓 Weekend cohort: 6 hours every weekend
+
+    Every class is recorded and waiting in your student classroom, so a busy week never sets you back.
+
+    Which one fits your life? Comment A (weekday) or B (weekend) 👇
+
+    #WiendyNET #LearnToCode #TechInNigeria #OnlineClasses #AbujaTech
+
+# ============================================================ DAY 3
+- id: d03-m
+  day: 3
+  slot: morning
+  slides:
+    - t: cover
+      tag: Data tip
+      title: "6 Excel shortcuts that [[save hours]]"
+      sub: "Data analysts use these every single day. (Windows shortcuts.)"
+    - t: point
+      n: "01"
+      title: "Ctrl + T"
+      body: "Turns your data into a proper [[table]], with filters, banded rows and formulas that auto-extend."
+    - t: point
+      n: "02"
+      title: "Ctrl + Shift + L"
+      body: "Switches [[filters]] on or off for your column headers instantly."
+    - t: point
+      n: "03"
+      title: "Ctrl + Arrow keys"
+      body: "Jumps to the [[edge of your data]]. No more scrolling through 10,000 rows."
+    - t: point
+      n: "04"
+      title: "Alt + ="
+      body: "Instant [[AutoSum]] of the cells above or to the left."
+    - t: point
+      n: "05"
+      title: "Ctrl + ;"
+      body: "Inserts [[today's date]] into a cell. Perfect for logs and trackers."
+    - t: point
+      n: "06"
+      title: "F4"
+      body: "While typing a formula, it toggles a reference between relative and [[absolute]] ($A$1)."
+    - t: statement
+      title: "Which one is [[new]] to you?"
+      sub: "Save this and try all six tomorrow at work."
+  caption: |
+    Stop clicking around Excel like it's 2010 😄
+
+    ⌨️ Ctrl + T → instant table
+    ⌨️ Ctrl + Shift + L → filters on/off
+    ⌨️ Ctrl + Arrow → jump to the end of your data
+    ⌨️ Alt + = → AutoSum
+    ⌨️ Ctrl + ; → today's date
+    ⌨️ F4 → lock a cell reference ($A$1)
+
+    Which one is new to you? 👇 Save this for your next spreadsheet.
+
+    #WiendyNET #Excel #DataAnalytics #ExcelTips #TechInNigeria
+
+- id: d03-n
+  day: 3
+  slot: midday
+  slides:
+    - t: statement
+      art: musa
+      chips: ["HTML", "CSS", "JavaScript"]
+      tag: Fill in the blank
+      title: "HTML stands for\nHyperText [[______]] Language"
+      sub: "Comment the missing word. Let's see who gets it first."
+  caption: |
+    Easy one or tricky one? 🤔
+
+    HTML stands for HyperText ______ Language.
+
+    Drop the missing word in the comments 👇 Let's see who gets it first!
+
+    #WiendyNET #WebDevelopment #HTML #LearnToCode #CodingQuiz
+
+- id: d03-e
+  day: 3
+  slot: evening
+  expires: 2027-02-22
+  slides:
+    - t: cover
+      photo: p4
+      layout: split
+      focus: [0.5, 0.35]
+      sticker: "From ₦75,000"
+      tag: Fees, made simple
+      title: "₦225,000. Pay in [[3 instalments.]]"
+      sub: "Start with ₦75,000 and spread the rest. No excuses now."
+    - t: list
+      tag: What it covers
+      title: "One fee. [[Everything]] included."
+      items:
+        - "3 months of live, instructor-led classes"
+        - "Recordings of every class"
+        - "Practical projects + a [[capstone]]"
+        - "Internship support after training"
+        - "Pay by Paystack or bank transfer"
+    - t: cta
+  caption: |
+    Let's talk money 💰 because we know it matters.
+
+    💳 Full course fee: ₦225,000
+    ✂️ Pay in up to 3 instalments
+    🚀 Start with as little as ₦75,000
+
+    That covers 3 months of live classes, recordings of every class, weekly practicals, a capstone project and internship support.
+
+    Pay by Paystack or bank transfer.
+
+    📅 Cohort 1: 25 Jan 2027 · Cohort 2: 22 Feb 2027
+    📧 info@wiendynet.com.ng · 📞 0803 992 1270
+
+    Questions? Ask in the comments, we reply 👇
+
+    #WiendyNET #TechTraining #LearnToCode #TechInNigeria #AbujaTech
+
+# ============================================================ DAY 4
+- id: d04-m
+  day: 4
+  slot: morning
+  slides:
+    - t: cover
+      art: musa
+      chips: ["git init", "git add", "git push"]
+      tag: Git basics
+      title: "Your first project on GitHub in [[6 commands]]"
+      sub: "Employers will check your GitHub. Here's how to get on it."
+    - t: code
+      tag: Start tracking
+      title: "1 & 2: start the repo and stage files"
+      code: |
+        $ git init
+        $ git add .
+      note: "init turns your folder into a Git repo. add . stages every changed file."
+    - t: code
+      tag: Save a snapshot
+      title: "3: commit your work"
+      code: |
+        $ git commit -m "First version"
+      note: "A commit is a saved checkpoint you can always go back to. Write clear messages."
+    - t: code
+      tag: Connect to GitHub
+      title: "4 & 5: link and push"
+      code: |
+        $ git branch -M main
+        $ git remote add origin <your-repo-url>
+        $ git push -u origin main
+      note: "Create an empty repo on github.com first, then paste its URL."
+    - t: code
+      tag: Stay in sync
+      title: "6: pull the latest changes"
+      code: |
+        $ git pull
+      note: "Working on another laptop or with a team? Pull before you start."
+    - t: statement
+      title: "Your GitHub is your [[new CV]]"
+      sub: "Save this and push your first project this week."
+  caption: |
+    In tech, your GitHub speaks louder than your CV 📂
+
+    Get your first project online:
+    1. git init
+    2. git add .
+    3. git commit -m "First version"
+    4. git remote add origin <url>
+    5. git push -u origin main
+    6. git pull (to stay in sync)
+
+    💾 Save this. Push something this week and drop your GitHub link below 👇 Let's cheer each other on!
+
+    #WiendyNET #Git #GitHub #LearnToCode #DevOps
+
+- id: d04-n
+  day: 4
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Myth or fact?
+      q: "\"You need a Computer Science degree to get a job in tech.\""
+      options: ["Fact", "Myth"]
+    - t: answer
+      answer: "Myth."
+      body: "A degree helps, but many tech roles hire on [[skills you can prove]]: a portfolio, a GitHub, real projects. Plenty of great engineers studied accounting, biology or nothing related at all."
+  caption: |
+    Myth or fact? 🤔
+
+    "You need a Computer Science degree to work in tech."
+
+    Comment MYTH or FACT before you swipe 👇
+
+    And if you switched into tech from another field, tell us what you studied! Let's encourage someone today 💪🏾
+
+    #WiendyNET #TechCareers #CareerChange #TechInNigeria #LearnToCode
+
+- id: d04-e
+  day: 4
+  slot: evening
+  slides:
+    - t: cover
+      photo: p2
+      layout: circle
+      focus: [0.5, 0.3]
+      tag: The journey
+      title: "Zero to job-ready in [[3 months]]"
+      sub: "Here's what the WiendyNET journey actually looks like."
+    - t: point
+      n: "M1"
+      title: Foundations
+      body: "Set up your tools, learn the core concepts and write your [[first real code]]. No experience assumed."
+    - t: point
+      n: "M2"
+      title: Build
+      body: "Weekly practicals. You build small projects that look like [[real work]], not toy examples."
+    - t: point
+      n: "M3"
+      title: Capstone
+      body: "You build a complete [[capstone project]] for your portfolio, then move into internship support."
+    - t: statement
+      title: "3 months from now, you could be [[building]]"
+      sub: "Or you could be exactly where you are today. Your call."
+  caption: |
+    What does 3 months with WiendyNET look like? 🗺️
+
+    📘 Month 1: Foundations. Tools, core concepts, your first real code.
+    🛠 Month 2: Build. Weekly practicals that look like real work.
+    🎓 Month 3: Capstone. A full project for your portfolio, then internship support.
+
+    3 months will pass anyway. Where do you want to be when they do? 👇
+
+    #WiendyNET #LearnToCode #TechCareers #TechInNigeria #AbujaTech
+
+# ============================================================ DAY 5
+- id: d05-m
+  day: 5
+  slot: morning
+  slides:
+    - t: cover
+      art: amaka
+      chips: ["SELECT", "FROM", "WHERE", "GROUP BY"]
+      tag: SQL tip
+      title: "5 SQL keywords that do [[80% of the work]]"
+      sub: "Learn these and you can already answer real business questions."
+    - t: list
+      tag: The big five
+      title: "Know what each one does"
+      numbered: true
+      items:
+        - "[[SELECT]]: which columns you want"
+        - "[[FROM]]: which table they live in"
+        - "[[WHERE]]: filter the rows"
+        - "[[GROUP BY]]: summarise by category"
+        - "[[ORDER BY]]: sort the result"
+    - t: code
+      tag: All together
+      title: "Total sales per state, highest first"
+      code: |
+        SELECT state, SUM(amount) AS total
+        FROM sales
+        WHERE year = 2026
+        GROUP BY state
+        ORDER BY total DESC;
+      note: "Five keywords. One query. A question your boss actually asks."
+    - t: statement
+      title: "Data jobs start with [[SQL]]"
+      sub: "Save this and try it on any sample dataset."
+  caption: |
+    Want a data job? Learn SQL first 📊
+
+    These 5 keywords handle most everyday queries:
+    🔹 SELECT
+    🔹 FROM
+    🔹 WHERE
+    🔹 GROUP BY
+    🔹 ORDER BY
+
+    Swipe to see them answer a real business question in one query 👉
+
+    💾 Save it. Which state do you think would top a sales table in Nigeria? 👇
+
+    #WiendyNET #SQL #DataAnalytics #DataScience #LearnToCode
+
+- id: d05-n
+  day: 5
+  slot: midday
+  slides:
+    - t: versus
+      tag: This or that
+      q: "Buying a laptop to learn coding. Which one?"
+      a: {title: "8GB RAM + SSD", body: "Less memory, but a fast solid-state drive."}
+      b: {title: "16GB RAM + HDD", body: "More memory, but an old spinning hard drive."}
+    - t: answer
+      tag: Our take
+      answer: "Go for the SSD."
+      body: "An SSD makes [[everything]] feel faster: booting, opening VS Code, installing packages. 8GB is fine to start. Upgrade RAM later when you're running heavier tools like Docker."
+  caption: |
+    Laptop debate time 💻🔥
+
+    You're buying a laptop to learn coding. Which one?
+    A) 8GB RAM + SSD
+    B) 16GB RAM + HDD
+
+    Comment A or B, then swipe for our take 👉
+
+    #WiendyNET #LearnToCode #TechTips #Laptop #TechInNigeria
+
+- id: d05-e
+  day: 5
+  slot: evening
+  slides:
+    - t: cover
+      art: musa
+      chips: ["Networking", "Linux", "Ethical hacking"]
+      tag: Course spotlight
+      title: "Cyber Security: [[protect]] what matters"
+      sub: "Every bank app, every WhatsApp chat, every company needs defenders."
+    - t: list
+      tag: You'll learn
+      title: "Inside the Cyber Security track"
+      items:
+        - "Networking and Linux fundamentals"
+        - "How attackers think (and how to stop them)"
+        - "[[Ethical hacking]] basics in safe labs"
+        - "Securing systems, accounts and data"
+        - "A capstone security project"
+    - t: statement
+      title: "Fraudsters are learning. [[Are you?]]"
+      sub: "Ask us about the Cyber Security track in the comments."
+  caption: |
+    Fraud, hacked accounts, data leaks 😬 Nigeria needs more people who know how to stop them.
+
+    Our Cyber Security track covers:
+    🔐 Networking & Linux fundamentals
+    🕵🏾 How attackers think
+    🧪 Ethical hacking basics in safe labs
+    🛡 Securing systems, accounts and data
+    🎓 A capstone security project
+
+    Interested? Comment "CYBER" and we'll send you the details 👇
+
+    #WiendyNET #CyberSecurity #EthicalHacking #TechInNigeria #InfoSec
+
+# ============================================================ DAY 6
+- id: d06-m
+  day: 6
+  slot: morning
+  slides:
+    - t: cover
+      tag: Starter kit
+      title: "5 free tools every tech learner [[should install]]"
+      sub: "All free. All used by professionals every day."
+    - t: point
+      n: "01"
+      title: VS Code
+      body: "The code editor most developers use. Free, light, and packed with [[extensions]]."
+    - t: point
+      n: "02"
+      title: Git
+      body: "Tracks every change to your code so you can [[undo mistakes]] and collaborate."
+    - t: point
+      n: "03"
+      title: Python
+      body: "The language for data, automation and backends. Great [[first language]]."
+    - t: point
+      n: "04"
+      title: Node.js
+      body: "Runs JavaScript outside the browser. Needed for [[React]], Next.js and most web tooling."
+    - t: point
+      n: "05"
+      title: Postman
+      body: "Test APIs without writing code. Essential once you start working with [[backends]]."
+    - t: statement
+      title: "Install one [[today]]"
+      sub: "Which tool should we do a full tutorial on? Comment below."
+  caption: |
+    Your free starter kit for tech 🧰
+
+    1️⃣ VS Code: your code editor
+    2️⃣ Git: version control
+    3️⃣ Python: data, automation, backends
+    4️⃣ Node.js: modern web development
+    5️⃣ Postman: testing APIs
+
+    All free. All used by professionals.
+
+    Which one should we do a full beginner tutorial on? Vote in the comments 👇
+
+    #WiendyNET #LearnToCode #VSCode #Python #DeveloperTools
+
+- id: d06-n
+  day: 6
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Guess the output
+      q: "What does this JavaScript print?"
+      code: |
+        console.log(typeof null);
+      options: ['"null"', '"object"', '"undefined"', "Error"]
+    - t: answer
+      answer: 'B: "object"'
+      body: "It's a famous JavaScript [[quirk]] from the very first version of the language. null is not really an object, but typeof says it is, and it can't be fixed without breaking old websites."
+  caption: |
+    JavaScript developers, this one has fooled even seniors 😂
+
+    console.log(typeof null);
+
+    A) "null"
+    B) "object"
+    C) "undefined"
+    D) Error
+
+    Comment your answer, then swipe 👉 Did you get it right?
+
+    #WiendyNET #JavaScript #WebDevelopment #CodingChallenge #LearnToCode
+
+- id: d06-e
+  day: 6
+  slot: evening
+  expires: 2027-02-22
+  slides:
+    - t: statement
+      photo: p1
+      layout: circle
+      focus: [0.5, 0.3]
+      tag: Tag them
+      title: "Tag the friend who's been saying\n[[\"I'll start tech next year\"]]"
+      sub: "Next year is almost here. Cohort 1 starts 25 January 2027."
+  caption: |
+    We all have that one friend 😂 Every year: "I'll start tech next year."
+
+    Well... next year is basically here 👀
+
+    Tag them below 👇 and send them this: WiendyNET Cohort 1 starts 25 January 2027.
+
+    💳 ₦225,000 in up to 3 instalments
+    📧 info@wiendynet.com.ng
+
+    #WiendyNET #LearnToCode #TechInNigeria #NewYearNewSkills #AbujaTech
+
+# ============================================================ DAY 7
+- id: d07-m
+  day: 7
+  slot: morning
+  slides:
+    - t: cover
+      art: emeka
+      chips: ["CI/CD", "Docker", "AWS", "Alerts"]
+      tag: Career explained
+      title: "What does a DevOps engineer [[actually do]] all day?"
+      sub: "One of the best-paid roles in tech. Here's the real job."
+    - t: point
+      n: "01"
+      title: Automate deployments
+      body: "Build [[CI/CD pipelines]] so code goes from a developer's laptop to live users safely, automatically."
+      chips: [GitHub Actions, Jenkins]
+    - t: point
+      n: "02"
+      title: Run the cloud
+      body: "Create and manage servers, databases and networks on [[AWS, Azure or GCP]], often as code."
+      chips: [AWS, Terraform]
+    - t: point
+      n: "03"
+      title: Package apps
+      body: "Put applications into [[containers]] so they run the same everywhere."
+      chips: [Docker, Kubernetes]
+    - t: point
+      n: "04"
+      title: Watch everything
+      body: "Set up [[monitoring and alerts]] so problems are fixed before users notice."
+      chips: [Prometheus, Grafana]
+    - t: statement
+      title: "Less firefighting. More [[automation]]."
+      sub: "Want this career? Comment DEVOPS and we'll show you the path."
+  caption: |
+    "DevOps" sounds mysterious, but the job is very real ⚙️
+
+    A DevOps engineer:
+    🚀 Automates deployments (CI/CD)
+    ☁️ Runs cloud infrastructure (AWS, Azure, GCP)
+    📦 Packages apps in containers (Docker, Kubernetes)
+    📈 Monitors everything (Prometheus, Grafana)
+
+    Our DevOps track is taught by an engineer who does this every day.
+
+    Comment DEVOPS 👇 and we'll show you the path.
+
+    #WiendyNET #DevOps #CloudComputing #AWS #TechCareers
+
+- id: d07-n
+  day: 7
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Tell us
+      q: "Which programming language did you hear about [[first]]?"
+      options: ["Python", "JavaScript", "Java", "C / C++"]
+      hint: "Comment A, B, C or D"
+  caption: |
+    Throwback question 🕰️
+
+    Which programming language did you hear about FIRST?
+    A) Python 🐍
+    B) JavaScript 🌐
+    C) Java ☕
+    D) C / C++ ⚙️
+
+    Comment your letter, and tell us where you heard it (school? a friend? YouTube?) 👇
+
+    #WiendyNET #Programming #LearnToCode #Python #JavaScript
+
+- id: d07-e
+  day: 7
+  slot: evening
+  slides:
+    - t: cover
+      art: amaka
+      chips: ["Python", "Django", "APIs"]
+      tag: Course spotlight
+      title: "Python with Django: build [[real web apps]]"
+      sub: "Learn the language behind Instagram's backend and much of the data world."
+    - t: list
+      tag: You'll learn
+      title: "Inside the Python with Django track"
+      items:
+        - "Python from absolute zero"
+        - "Databases and the Django ORM"
+        - "User login, forms and [[admin dashboards]]"
+        - "Building and consuming REST APIs"
+        - "Deploying your app [[live online]]"
+    - t: statement
+      title: "One language. [[Many careers.]]"
+      sub: "Backend, data, automation, AI. Python opens all the doors."
+  caption: |
+    Why Python with Django? 🐍
+
+    Python is one of the most popular languages in the world, and Django lets you build complete, secure web apps fast. Instagram itself was built on Django!
+
+    You'll learn:
+    ✅ Python from zero
+    ✅ Databases & the Django ORM
+    ✅ Logins, forms & admin dashboards
+    ✅ REST APIs
+    ✅ Deploying your app live
+
+    Comment PYTHON 👇 for details.
+
+    #WiendyNET #Python #Django #WebDevelopment #LearnToCode
+
+# ============================================================ DAY 8
+- id: d08-m
+  day: 8
+  slot: morning
+  slides:
+    - t: cover
+      tag: Data tip
+      title: "Excel or Power BI? [[When to use which]]"
+      sub: "Data analysts need both. Here's the simple rule."
+    - t: versus
+      tag: Side by side
+      q: "Pick the right tool for the job"
+      a: {title: "Excel", body: "Quick calculations, small to medium data, one-off reports, financial models."}
+      b: {title: "Power BI", body: "Big data, live dashboards, many data sources, reports your team checks every day."}
+      hint: "Which do you use more at work? A or B"
+    - t: statement
+      title: "Excel to [[explore]]. Power BI to [[share]]."
+      sub: "Learn Excel first, then Power BI. Save this."
+  caption: |
+    Excel vs Power BI: which should you learn? 📊
+
+    📗 Excel: quick analysis, small-to-medium data, one-off reports, financial models.
+    📙 Power BI: big data, live dashboards, many sources, reports your team checks daily.
+
+    Our rule: Excel to explore, Power BI to share. Learn both, in that order.
+
+    Which do you use more at work? Comment A or B 👇
+
+    #WiendyNET #PowerBI #Excel #DataAnalytics #DataAnalyst
+
+- id: d08-n
+  day: 8
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Quiz time
+      q: "Which of these is [[NOT]] a programming language?"
+      options: ["Python", "HTML", "Java", "Kotlin"]
+    - t: answer
+      answer: "B: HTML"
+      body: "HTML is a [[markup language]]. It describes the structure of a web page, but it has no logic: no conditions, no loops, no calculations. Still essential though!"
+  caption: |
+    This one starts arguments in every tech group chat 😂🔥
+
+    Which is NOT a programming language?
+    A) Python
+    B) HTML
+    C) Java
+    D) Kotlin
+
+    Comment your answer, swipe for ours, and defend yourself in the comments 👇
+
+    #WiendyNET #HTML #WebDevelopment #CodingQuiz #LearnToCode
+
+- id: d08-e
+  day: 8
+  slot: evening
+  slides:
+    - t: cover
+      art: emeka
+      chips: ["MongoDB", "Express", "React", "Node"]
+      tag: Course spotlight
+      title: "Full-stack web development with [[MERN]]"
+      sub: "Build the front end people see AND the back end that powers it."
+    - t: list
+      tag: The stack
+      title: "What MERN stands for"
+      items:
+        - "[[M]]ongoDB: the database"
+        - "[[E]]xpress: the server framework"
+        - "[[R]]eact: the user interface"
+        - "[[N]]ode.js: JavaScript on the server"
+    - t: statement
+      title: "One language, [[front to back]]"
+      sub: "With MERN, JavaScript runs everywhere. Comment WEB for details."
+  caption: |
+    Want to build complete web apps on your own? 🌐
+
+    The MERN stack:
+    🍃 MongoDB: database
+    🚂 Express: server
+    ⚛️ React: user interface
+    🟢 Node.js: JavaScript on the server
+
+    One language from front end to back end. That's why so many startups use it.
+
+    Comment WEB 👇 and we'll send you the full course outline.
+
+    #WiendyNET #MERN #WebDevelopment #ReactJS #FullStack
+
+# ============================================================ DAY 9
+- id: d09-m
+  day: 9
+  slot: morning
+  slides:
+    - t: cover
+      art: ngozi
+      chips: ["Image", "Container", "Dockerfile"]
+      tag: Docker explained
+      title: "Docker, explained with a [[Nigerian kitchen]]"
+      sub: "The DevOps tool everyone talks about, made simple."
+    - t: point
+      n: "01"
+      title: "Dockerfile = the recipe"
+      body: "Written step by step: start with rice, add tomato, add pepper. Docker follows it [[exactly]], every time."
+    - t: point
+      n: "02"
+      title: "Image = the cooked pot"
+      body: "Build the recipe once and you get a ready pot of jollof, the [[image]], that can be served anywhere."
+    - t: point
+      n: "03"
+      title: "Container = one plate"
+      body: "Each plate served from the pot is a [[container]]. Serve 1 or 100. Every plate tastes the same."
+    - t: point
+      n: "04"
+      title: "Registry = the food warmer"
+      body: "Docker Hub stores your pots so any server can [[pick one up]] and serve it."
+    - t: statement
+      title: "\"It works on my machine\" is [[finished]]"
+      sub: "That's the problem Docker solves. Save this for later."
+  caption: |
+    Docker explained with jollof rice 🍛🐳
+
+    📝 Dockerfile = the recipe
+    🍲 Image = the cooked pot
+    🍽 Container = each plate served (all taste the same!)
+    🔥 Registry (Docker Hub) = the food warmer that stores the pots
+
+    That's why DevOps engineers love Docker: no more "but it works on my machine!" 😂
+
+    Did this make sense? Rate the explanation 1–10 in the comments 👇
+
+    #WiendyNET #Docker #DevOps #CloudComputing #TechInNigeria
+
+- id: d09-n
+  day: 9
+  slot: midday
+  slides:
+    - t: statement
+      photo: p2
+      layout: circle
+      focus: [0.5, 0.3]
+      tag: Finish the sentence
+      title: "\"I want to learn tech because [[...]]\""
+      sub: "Your answer might inspire someone scrolling today."
+  caption: |
+    Finish this sentence in the comments 👇
+
+    "I want to learn tech because..."
+
+    Money? Freedom? Remote work? Building something for your community? There's no wrong answer. Let's hear it! 💬
+
+    #WiendyNET #TechCareers #LearnToCode #TechInNigeria #Motivation
+
+- id: d09-e
+  day: 9
+  slot: evening
+  expires: 2027-02-22
+  slides:
+    - t: versus
+      tag: Your schedule
+      q: "Weekday or weekend: when will [[you]] learn?"
+      a: {title: "Weekday", body: "Mon, Wed & Fri. 2 hours per class."}
+      b: {title: "Weekend", body: "6 hours every weekend. One focused block."}
+      hint: "Comment A or B"
+    - t: cta
+      title: "Both start [[soon]]"
+  caption: |
+    Quick one ⏰ When do you learn best?
+
+    A) Weekday cohort: Mon, Wed & Fri, 2 hours per class
+    B) Weekend cohort: 6 hours every weekend
+
+    Comment A or B 👇 Both are live, online and fully recorded.
+
+    📅 Cohort 1: 25 January 2027
+    📅 Cohort 2: 22 February 2027
+    💳 ₦225,000 in up to 3 instalments
+
+    📧 info@wiendynet.com.ng · 📞 0803 992 1270
+
+    #WiendyNET #OnlineClasses #LearnToCode #TechInNigeria #AbujaTech
+
+# ============================================================ DAY 10
+- id: d10-m
+  day: 10
+  slot: morning
+  slides:
+    - t: cover
+      art: ada
+      chips: ["Python", "input()", "float()", "print()"]
+      tag: Python mini-project
+      title: "Build a tip calculator in [[5 lines]] of Python"
+      sub: "Your first useful program. Copy it, run it, change it."
+    - t: code
+      tag: The code
+      title: "tip.py"
+      code: |
+        bill = float(input("Bill: "))
+        pct = float(input("Tip %: "))
+        tip = bill * pct / 100
+        print(f"Tip:   ₦{tip:,.2f}")
+        print(f"Total: ₦{bill + tip:,.2f}")
+      note: "input() asks the user, float() turns text into a number, the f-string formats it nicely."
+    - t: code
+      tag: Run it
+      title: "What you'll see"
+      code: |
+        $ python tip.py
+        Bill: 18500
+        Tip %: 10
+        Tip:   ₦1,850.00
+        Total: ₦20,350.00
+    - t: statement
+      title: "Now [[upgrade]] it"
+      sub: "Challenge: split the total between friends. Post your code in the comments."
+  caption: |
+    Your first USEFUL Python program 🐍💡
+
+    5 lines. A tip calculator that formats naira properly.
+
+    🧠 You'll practise: input(), float(), maths and f-strings.
+
+    🏆 Challenge: upgrade it to split the bill between friends. Paste your code in the comments 👇 Let's see who writes the cleanest version!
+
+    #WiendyNET #Python #LearnPython #CodingProject #LearnToCode
+
+- id: d10-n
+  day: 10
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Guess the output
+      q: "What does this print?"
+      code: |
+        print(len("WiendyNET"))
+      options: ["8", "9", "10", "Error"]
+    - t: answer
+      answer: "B: 9"
+      body: "len() counts every [[character]] in the string: W-i-e-n-d-y-N-E-T. That's 9. Spaces and symbols count too, if there are any."
+  caption: |
+    Quick Python test 🐍
+
+    print(len("WiendyNET"))
+
+    A) 8
+    B) 9
+    C) 10
+    D) Error
+
+    Count carefully 😄 Comment your answer, then swipe 👉
+
+    #WiendyNET #Python #CodingChallenge #LearnPython #CodingQuiz
+
+- id: d10-e
+  day: 10
+  slot: evening
+  slides:
+    - t: cover
+      art: ngozi
+      chips: ["React Native", "Android", "iOS"]
+      tag: Course spotlight
+      title: "Mobile apps for [[Android and iOS]] with one codebase"
+      sub: "React Native lets you build for both, with JavaScript."
+    - t: list
+      tag: You'll learn
+      title: "Inside the Mobile App track"
+      items:
+        - "JavaScript and React fundamentals"
+        - "Screens, navigation and layouts"
+        - "Connecting your app to [[APIs and databases]]"
+        - "Logins, storage and notifications"
+        - "Preparing your app for the [[app stores]]"
+    - t: statement
+      title: "Your idea. [[Everyone's pocket.]]"
+      sub: "What app would you build? Tell us in the comments."
+  caption: |
+    Got an app idea in your head? 📱💡
+
+    With React Native, one codebase gives you an app for BOTH Android and iOS.
+
+    Our Mobile App track covers:
+    ✅ JavaScript & React fundamentals
+    ✅ Screens & navigation
+    ✅ APIs & databases
+    ✅ Logins, storage & notifications
+    ✅ Getting ready for the app stores
+
+    What app would you build first? 👇
+
+    #WiendyNET #ReactNative #MobileAppDevelopment #AppDevelopment #LearnToCode
+
+# ============================================================ DAY 11
+- id: d11-m
+  day: 11
+  slot: morning
+  slides:
+    - t: cover
+      art: tunde
+      chips: ["GitHub", "Projects", "LinkedIn"]
+      tag: Career tip
+      title: "No experience? Build a portfolio [[anyway]]"
+      sub: "How to show employers you can do the job before anyone hires you."
+    - t: list
+      tag: The playbook
+      title: "5 steps to a portfolio that gets replies"
+      numbered: true
+      items:
+        - "Build [[3 projects]] that solve real problems"
+        - "Put every project on GitHub"
+        - "Write a clear README for each one"
+        - "Share what you built on LinkedIn"
+        - "Make one project your [[best work]]"
+    - t: statement
+      title: "Projects > [[certificates]]"
+      sub: "A certificate says you attended. A project shows you can build."
+  caption: |
+    "They want experience, but how do I get experience if no one hires me?" 😩
+
+    Build a portfolio:
+    1️⃣ 3 projects that solve real problems
+    2️⃣ Every project on GitHub
+    3️⃣ A clear README for each
+    4️⃣ Share your work on LinkedIn
+    5️⃣ Make one project your best work
+
+    A certificate says you attended. A project shows you can build. 💪🏾
+
+    Save this and share it with a job hunter 👇
+
+    #WiendyNET #TechCareers #Portfolio #LearnToCode #TechInNigeria
+
+- id: d11-n
+  day: 11
+  slot: midday
+  slides:
+    - t: versus
+      tag: Red flag or green flag?
+      q: "A tech course that's [[only slides and videos]]. No practicals."
+      a: {title: "Green flag", body: "Theory first, practice later."}
+      b: {title: "Red flag", body: "You can't learn to build by only watching."}
+      hint: "Comment A (green) or B (red)"
+  caption: |
+    🚩 or 💚?
+
+    A tech course that's only slides and videos, with no practicals at all.
+
+    A) Green flag 💚
+    B) Red flag 🚩
+
+    Comment A or B and tell us why 👇
+
+    (Our view: you learn to build by building. That's why every WiendyNET class has hands-on practicals.)
+
+    #WiendyNET #LearnToCode #TechTraining #TechInNigeria #RedFlagGreenFlag
+
+- id: d11-e
+  day: 11
+  slot: evening
+  slides:
+    - t: cover
+      photo: p3
+      layout: overlay
+      focus: [0.5, 0.3]
+      tag: After training
+      title: "We don't stop at [[the last class]]"
+      sub: "A capstone project and internship support, so you leave with proof."
+    - t: point
+      n: "01"
+      title: The capstone
+      body: "In your final month you build a [[complete project]] from scratch: planned, built, tested and presented."
+    - t: point
+      n: "02"
+      title: Internship support
+      body: "After training, we help you take the next step into [[real work experience]]."
+    - t: statement
+      title: "Leave with skills [[and proof]]"
+      sub: "Ask us about internship support in the comments."
+  caption: |
+    Most courses end at the last class. Ours doesn't 🎓
+
+    🛠 Capstone project: in your final month you build a complete project from scratch, ready for your portfolio.
+
+    🤝 Internship support: after training, we help you take your next step into real work experience.
+
+    Leave with skills AND proof. Questions? Drop them below 👇
+
+    #WiendyNET #Internship #TechCareers #LearnToCode #TechInNigeria
+
+# ============================================================ DAY 12
+- id: d12-m
+  day: 12
+  slot: morning
+  slides:
+    - t: cover
+      art: amaka
+      chips: ["2FA", "OTP", "Updates"]
+      tag: Stay safe online
+      title: "5 habits that stop [[most hacks]]"
+      sub: "Cyber security starts with you. Share this with your family."
+    - t: point
+      n: "01"
+      title: Turn on 2FA
+      body: "Two-factor authentication on WhatsApp, email and banking. A stolen password [[alone]] won't get them in."
+    - t: point
+      n: "02"
+      title: One password per account
+      body: "Reusing passwords means one leak opens [[everything]]. A password manager remembers them for you."
+    - t: point
+      n: "03"
+      title: Check before you click
+      body: "Fake bank alerts and \"you've won\" links are everywhere. Check the [[sender and the link]] first."
+    - t: point
+      n: "04"
+      title: Never share OTPs
+      body: "No bank, telco or real company will ever ask for your [[OTP or PIN]]. Anyone who asks is a scammer."
+    - t: point
+      n: "05"
+      title: Update your apps
+      body: "Updates fix security holes that attackers [[already know about]]. Don't keep postponing them."
+    - t: statement
+      title: "[[Share]] this with someone you love"
+      sub: "Especially the person who still forwards every \"free data\" link."
+  caption: |
+    Most hacks don't need a genius hacker, just one careless click 🔐
+
+    ✅ Turn on 2FA (WhatsApp, email, banking)
+    ✅ Use a different password for every account
+    ✅ Check the sender and link before you click
+    ✅ NEVER share your OTP or PIN, with anyone
+    ✅ Update your apps
+
+    Share this with your parents and that one friend who forwards every "free data" link 😂👇
+
+    #WiendyNET #CyberSecurity #OnlineSafety #ScamAlert #TechInNigeria
+
+- id: d12-n
+  day: 12
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Quiz time
+      q: "What does CSS stand for?"
+      options: ["Computer Style Sheets", "Cascading Style Sheets", "Creative Style System", "Colourful Style Sheets"]
+    - t: answer
+      answer: "B: Cascading Style Sheets"
+      body: "\"Cascading\" means styles [[flow down]] and stack: when two rules clash, CSS decides which one wins based on order and how specific each rule is."
+  caption: |
+    Web dev quiz 🎨
+
+    What does CSS stand for?
+    A) Computer Style Sheets
+    B) Cascading Style Sheets
+    C) Creative Style System
+    D) Colourful Style Sheets
+
+    Comment your answer, then swipe 👉
+
+    #WiendyNET #CSS #WebDevelopment #CodingQuiz #LearnToCode
+
+- id: d12-e
+  day: 12
+  slot: evening
+  slides:
+    - t: cover
+      art: ada
+      chips: ["Python", "Excel", "SQL", "Power BI"]
+      tag: Course spotlight
+      title: "Data Science & Business Analytics: [[data that decides]]"
+      sub: "Companies run on data. People who can read it run the meetings."
+    - t: versus
+      tag: Which fits you?
+      q: "Two data paths"
+      a: {title: "Data Science", body: "Python, statistics and machine learning. You predict what happens next."}
+      b: {title: "Business Analytics", body: "Excel, SQL and Power BI. You explain what's happening and why."}
+      hint: "Which one sounds like you? A or B"
+    - t: statement
+      title: "Numbers don't lie. [[Learn to read them.]]"
+      sub: "Comment DATA for the course outline."
+  caption: |
+    Love numbers? There's a data career for you 📈
+
+    🔬 Data Science: Python, statistics, machine learning. You predict what happens next.
+    📊 Business Analytics: Excel, SQL, Power BI. You explain what's happening and why.
+
+    Which one sounds like you? Comment A or B 👇 or type DATA for the course outline.
+
+    #WiendyNET #DataScience #BusinessAnalytics #DataAnalytics #TechInNigeria
+
+# ============================================================ DAY 13
+- id: d13-m
+  day: 13
+  slot: morning
+  slides:
+    - t: cover
+      tag: Cloud explained
+      title: "IaaS, PaaS, SaaS, explained with [[a shop]]"
+      sub: "The three ways companies use the cloud, in plain English."
+    - t: point
+      n: "IaaS"
+      title: Rent an empty shop
+      body: "You get the space; you bring shelves, stock and staff. [[You manage almost everything.]] Example: AWS EC2."
+    - t: point
+      n: "PaaS"
+      title: Rent a furnished shop
+      body: "Shelves and power are ready. You just bring your [[products]] (your code). Example: Heroku, Render."
+    - t: point
+      n: "SaaS"
+      title: Just buy from the shop
+      body: "Everything is done for you. You simply [[use it]]. Example: Gmail, Zoom, Canva."
+    - t: statement
+      title: "Cloud engineers work [[across all three]]"
+      sub: "Save this for your next interview question."
+  caption: |
+    Cloud jargon made simple ☁️🏪
+
+    🏚 IaaS = renting an empty shop. You set up everything (e.g. AWS EC2)
+    🏬 PaaS = renting a furnished shop. Just bring your products/code (e.g. Render, Heroku)
+    🛍 SaaS = buying from the shop. Just use it (e.g. Gmail, Zoom)
+
+    This question comes up in cloud interviews a lot. Save it 💾
+
+    Which one does your company use most? 👇
+
+    #WiendyNET #CloudComputing #AWS #DevOps #TechInNigeria
+
+- id: d13-n
+  day: 13
+  slot: midday
+  slides:
+    - t: statement
+      art: emeka
+      chips: ["Traffic", "Power", "Transport"]
+      tag: Your idea
+      title: "If you could build [[one app]] to fix a Nigerian problem, what would it be?"
+      sub: "Drop your idea in the comments."
+  caption: |
+    Let's dream a little 💭🇳🇬
+
+    If you could build ONE app to fix a problem in Nigeria, what would it be?
+
+    Traffic? Power? Transport fares? Finding a good mechanic? 😂
+
+    Drop your idea in the comments 👇 Let's see what Nigeria needs most!
+
+    #WiendyNET #NaijaTech #StartupIdeas #TechInNigeria #BuildInPublic
+
+- id: d13-e
+  day: 13
+  slot: evening
+  slides:
+    - t: cover
+      art: tunde
+      chips: ["Design", "Physics", "Sound", "Levels"]
+      tag: Course spotlight
+      title: "Game Development: from [[player]] to [[creator]]"
+      sub: "You've played the games. Now learn how they're made."
+    - t: list
+      tag: You'll learn
+      title: "Inside the Game Dev track"
+      items:
+        - "Game design basics: rules, levels, fun"
+        - "Programming player movement and physics"
+        - "Graphics, sound and animation"
+        - "Scoring, menus and saving progress"
+        - "Publishing your [[first playable game]]"
+    - t: statement
+      title: "Africa's next big game could be [[yours]]"
+      sub: "What game would you make? Tell us below."
+  caption: |
+    Gamers, this one's for you 🎮
+
+    Stop just playing games. Start making them.
+
+    Our Game Development track covers:
+    🎯 Game design basics
+    🏃🏾 Player movement & physics
+    🎨 Graphics, sound & animation
+    🏆 Scoring, menus & saving progress
+    🚀 Publishing your first playable game
+
+    What game would you build? Describe it in one line 👇
+
+    #WiendyNET #GameDevelopment #GameDev #LearnToCode #AfricanGaming
+
+# ============================================================ DAY 14
+- id: d14-m
+  day: 14
+  slot: morning
+  slides:
+    - t: cover
+      art: ngozi
+      chips: ["VS Code", "Git", "Python"]
+      tag: Beginner checklist
+      title: "Your first week of coding: [[a checklist]]"
+      sub: "Tick these off and you're officially a developer in training."
+    - t: list
+      tag: Week 1
+      title: "Do these 6 things"
+      numbered: true
+      items:
+        - "Install VS Code and Git"
+        - "Write and run \"Hello, World\""
+        - "Learn variables and data types"
+        - "Write an if-statement and a loop"
+        - "Push your code to [[GitHub]]"
+        - "Join a learning community"
+    - t: statement
+      title: "Small steps. [[Every day.]]"
+      sub: "Save this. Screenshot it. Tick them off."
+  caption: |
+    Starting your coding journey? Here's your week 1 checklist ✅
+
+    ☐ Install VS Code & Git
+    ☐ Write and run "Hello, World"
+    ☐ Learn variables & data types
+    ☐ Write an if-statement and a loop
+    ☐ Push your code to GitHub
+    ☐ Join a learning community
+
+    Save it, screenshot it, and comment "DONE" when you've ticked them all off 👇
+
+    #WiendyNET #LearnToCode #CodingForBeginners #Python #TechInNigeria
+
+- id: d14-n
+  day: 14
+  slot: midday
+  slides:
+    - t: quiz
+      tag: Guess the output
+      q: "What does this Python code print?"
+      code: |
+        print(10 // 3)
+      options: ["3.33", "3", "4", "1"]
+    - t: answer
+      answer: "B: 3"
+      body: "// is [[floor division]]: it divides and drops the remainder. 10 / 3 gives 3.333..., but 10 // 3 gives 3. Want the remainder? 10 % 3 gives 1."
+  caption: |
+    Last Python challenge of the week 🐍
+
+    print(10 // 3)
+
+    A) 3.33
+    B) 3
+    C) 4
+    D) 1
+
+    Note: it's TWO slashes 👀 Comment your answer, then swipe 👉
+
+    #WiendyNET #Python #CodingChallenge #LearnPython #CodingQuiz
+
+- id: d14-e
+  day: 14
+  slot: evening
+  expires: 2027-02-22
+  slides:
+    - t: cover
+      photo: p1
+      layout: overlay
+      focus: [0.5, 0.3]
+      sticker: "Enrol now"
+      tag: Enrolment open
+      title: "Two cohorts. [[One decision.]]"
+      sub: "Start in January or February 2027. Either way, start."
+    - t: list
+      tag: Choose your course
+      title: "Courses available"
+      items:
+        - "Data Analytics · Data Science · Business Analytics"
+        - "Cloud Engineering & DevOps"
+        - "Web Development (MERN) · Python with Django"
+        - "Cyber Security"
+        - "Mobile Apps (React Native) · Game Development"
+    - t: cta
+      title: "Your seat is [[waiting]]"
+  caption: |
+    2027 is your year to break into tech 🚀
+
+    📅 Cohort 1: Monday, 25 January 2027
+    📅 Cohort 2: Monday, 22 February 2027
+
+    📚 Data Analytics · Data Science · Business Analytics · Cloud & DevOps · Web Development (MERN) · Python with Django · Cyber Security · Mobile Apps · Game Development
+
+    💳 ₦225,000, in up to 3 instalments (from ₦75,000)
+    🎥 Live online classes, all recorded
+    🎓 Capstone project + internship support
+
+    📧 info@wiendynet.com.ng
+    📞 0803 992 1270 · 0704 111 3926
+
+    Comment "SEAT" 👇 and we'll reach out.
+
+    #WiendyNET #LearnToCode #TechInNigeria #AbujaTech #TechTraining
+
+# ============================================================ LAUNCH POST (manual only; not in the daily rotation)
+- id: t00
+  day: 0
+  slot: manual
+  slides:
+    - t: cover
+      art: ada
+      chips: ["Learn", "Build", "Get hired"]
+      tag: Welcome
+      title: "Welcome to [[WiendyNET]]"
+      sub: "Daily tech tips, quizzes and live classes. Follow to start learning."
+  caption: |
+    Welcome to WiendyNET 🚀
+
+    We're a tech training school helping Nigerians build real, job-ready skills, online, with live classes, recordings of every class and internship support.
+
+    Follow us for:
+    💡 Daily tech tips
+    🧠 Quizzes and coding challenges
+    🎓 Course and cohort updates
+
+    📅 Cohort 1 starts 25 January 2027 · Cohort 2 starts 22 February 2027
+    💳 ₦225,000, payable in up to 3 instalments
+    🌐 wiendynet.com.ng · 📞 0803 992 1270
+
+    Tap follow and say hi in the comments 👇
+
+    #WiendyNET #LearnToCode #TechInNigeria #AbujaTech #TechTraining

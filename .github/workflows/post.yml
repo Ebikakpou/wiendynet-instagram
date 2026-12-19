@@ -1,0 +1,54 @@
+name: Post to Instagram
+
+on:
+  schedule:
+    # 8:07am, 1:07pm and 7:07pm Lagos time (UTC+1). GitHub may start a few minutes late.
+    - cron: "7 7 * * *"
+    - cron: "7 12 * * *"
+    - cron: "7 18 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (show what would post, publish nothing)"
+        type: boolean
+        default: true
+      slot:
+        description: "Force a slot (morning / midday / evening). Leave blank for automatic."
+        required: false
+      post_id:
+        description: "Post one specific item now, e.g. d01-m. Leave blank for the schedule."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Publish
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          MEDIA_BRANCH: ${{ github.ref_name }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ -n "${{ inputs.slot }}" ]; then ARGS="$ARGS --slot ${{ inputs.slot }}"; fi
+          if [ -n "${{ inputs.post_id }}" ]; then ARGS="$ARGS --id ${{ inputs.post_id }}"; fi
+          python scripts/post.py $ARGS
+
+      - name: Save posting log
+        if: success()
+        run: bash scripts/commit_state.sh "Posted to Instagram"

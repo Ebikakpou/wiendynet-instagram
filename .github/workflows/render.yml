@@ -1,0 +1,35 @@
+name: Render post images
+
+# Whenever you edit content/posts.yaml or config.yaml, this redraws the images for
+# the posts that changed and commits them, so they're ready before posting time.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "config.yaml"
+      - "scripts/render.py"
+      - "assets/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/render.py
+      - run: bash scripts/commit_state.sh "Render post images" media

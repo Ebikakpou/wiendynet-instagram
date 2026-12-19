@@ -1,0 +1,71 @@
+# WiendyNET Instagram autopilot — the only file you normally edit.
+
+brand:
+  name: WiendyNET
+  handle: "@official_wiendynet"
+  website: wiendynet.com.ng
+  email: info@wiendynet.com.ng
+  phones: ["0803 992 1270", "0704 111 3926"]
+
+offer:
+  fee: "₦225,000"
+  payment_plan: "up to 3 instalments, from ₦75,000"
+  cohorts:
+    - name: Cohort 1 starts
+      date: Monday, 25 January 2027
+    - name: Cohort 2 starts
+      date: Monday, 22 February 2027
+
+schedule:
+  timezone: Africa/Lagos
+  # Day 1 of content/posts.yaml goes out on this date. Set it to the day after
+  # your setup is finished. Format: YYYY-MM-DD
+  start_date: 2026-12-19
+  # When the queue runs out, start again from day 1 (expired posts are skipped).
+  loop: true
+  # Which slot a run belongs to, by Lagos hour. The cron times live in
+  # .github/workflows/post.yml (07:07, 12:07, 18:07 UTC = 8am, 1pm, 7pm Lagos).
+  slots:
+    morning: [5, 11]     # 05:00–10:59
+    midday: [11, 16]     # 11:00–15:59
+    evening: [16, 24]    # 16:00–23:59
+
+instagram:
+  api_version: v24.0
+  # Needed for Unified-login tokens (start with EAA). It's the number shown under the
+  # account name on Meta's "Generate access tokens" screen. Not a secret.
+  account_id: "17841480361825266"
+
+# Automatic replies to comments containing these words (checked every hour).
+# Placeholders: {user} {website} {email} {phone} {fee} {plan} {next_cohort}
+# A post can add its own rules with a `replies:` block in content/posts.yaml.
+auto_reply:
+  enabled: true
+  max_per_run: 25
+  keywords:
+    DEVOPS: >-
+      Hi {user}! 🙌🏾 Our Cloud & DevOps track takes you through Linux, Git, Docker,
+      CI/CD and AWS with live classes and hands-on labs. {next_cohort}. Fee: {fee},
+      {plan}. Details at {website} or WhatsApp {phone}.
+    CYBER: >-
+      Hi {user}! 🔐 The Cyber Security track covers networking, Linux, ethical hacking
+      basics in safe labs and securing systems, ending in a capstone project.
+      {next_cohort}. Details at {website} or WhatsApp {phone}.
+    PYTHON: >-
+      Hi {user}! 🐍 Python with Django takes you from zero to building and deploying
+      real web apps. {next_cohort}. Fee: {fee}, {plan}. Details at {website} or WhatsApp {phone}.
+    WEB: >-
+      Hi {user}! 🌐 The full-stack (MERN) track covers HTML, CSS, JavaScript, React,
+      Node.js and MongoDB. {next_cohort}. Details at {website} or WhatsApp {phone}.
+    DATA: >-
+      Hi {user}! 📊 We offer Data Analytics, Data Science and Business Analytics
+      (Excel, SQL, Power BI, Python). {next_cohort}. Details at {website} or WhatsApp {phone}.
+    SEAT: >-
+      Yes {user}! 🎉 {next_cohort}. Fee: {fee}, {plan}. Register at {website}, email
+      {email} or WhatsApp {phone} and we'll get you set up.
+    FEE: >-
+      Hi {user}! The fee is {fee}, {plan}. Pay by Paystack or bank transfer.
+      Register at {website} or WhatsApp {phone}.
+    PRICE: >-
+      Hi {user}! The fee is {fee}, {plan}. Pay by Paystack or bank transfer.
+      Register at {website} or WhatsApp {phone}.
